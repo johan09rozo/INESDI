@@ -1,0 +1,439 @@
+{
+  "project": {
+    "name": "Facial Skin Analysis Landing",
+    "language": "es",
+    "brand": "Malva Beauty Shop",
+    "goal": "Captar usuarios, analizar su piel y recomendar productos personalizados",
+    "primary_cta": "Analiza tu piel ahora",
+    "secondary_cta": "Hablar con un asesor"
+  },
+  "seo": {
+    "title": "Análisis facial de piel | Diagnóstico personalizado",
+    "description": "Descubre tu tipo de piel y recibe recomendaciones personalizadas de skincare en minutos.",
+    "keywords": [
+      "análisis facial",
+      "diagnóstico de piel",
+      "skincare personalizado",
+      "tipo de piel",
+      "rutina facial"
+    ]
+  },
+  "theme": {
+    "palette": {
+      "primary": "#D97787",
+      "secondary": "#F7D9DE",
+      "accent": "#8C5E66",
+      "background": "#FFF8F9",
+      "text": "#2F2A2B",
+      "success": "#A3C9A8",
+      "warning": "#E8C07D"
+    },
+    "font": {
+      "heading": "Poppins",
+      "body": "Inter"
+    },
+    "style": "clean, minimal, beauty, modern, feminine"
+  },
+  "layout": {
+    "type": "single_page",
+    "max_width": "1200px",
+    "header_sticky": true,
+    "border_radius": "16px",
+    "section_spacing": "80px"
+  },
+  "header": {
+    "logo_text": "Malva Beauty Shop",
+    "menu": [
+      { "label": "Cómo funciona", "anchor": "#como-funciona" },
+      { "label": "Beneficios", "anchor": "#beneficios" },
+      { "label": "Resultados", "anchor": "#resultados" },
+      { "label": "FAQ", "anchor": "#faq" }
+    ],
+    "cta": {
+      "label": "Empieza tu análisis",
+      "anchor": "#scanner"
+    }
+  },
+  "hero": {
+    "id": "hero",
+    "eyebrow": "Diagnóstico facial inteligente",
+    "headline": "Descubre qué necesita tu piel en solo unos minutos",
+    "subheadline": "Sube una foto o completa un breve formulario para recibir un análisis facial personalizado y recomendaciones de productos ideales para ti.",
+    "primary_button": {
+      "label": "Analiza tu piel ahora",
+      "anchor": "#scanner"
+    },
+    "secondary_button": {
+      "label": "Hablar con un asesor",
+      "anchor": "#asesor"
+    },
+    "trust_badges": [
+      "Recomendaciones personalizadas",
+      "Proceso rápido y sencillo",
+      "Ideal para rutinas de skincare"
+    ],
+    "hero_image": {
+      "type": "image",
+      "src": "https://via.placeholder.com/700x800",
+      "alt": "Mujer usando herramienta de análisis facial"
+    }
+  },
+  "benefits": {
+    "id": "beneficios",
+    "title": "¿Por qué usar nuestro análisis facial?",
+    "items": [
+      {
+        "title": "Diagnóstico rápido",
+        "description": "Obtén una evaluación inicial de tu piel en pocos minutos."
+      },
+      {
+        "title": "Rutina personalizada",
+        "description": "Recibe recomendaciones adaptadas a tus necesidades y objetivos."
+      },
+      {
+        "title": "Compra con más seguridad",
+        "description": "Reduce la indecisión y encuentra productos más adecuados para tu tipo de piel."
+      },
+      {
+        "title": "Experiencia simple",
+        "description": "Solo necesitas una foto clara o responder unas preguntas básicas."
+      }
+    ]
+  },
+  "how_it_works": {
+    "id": "como-funciona",
+    "title": "Cómo funciona",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Sube tu foto o inicia el escaneo",
+        "description": "Usa una imagen clara de tu rostro, sin filtros y con buena iluminación."
+      },
+      {
+        "step": 2,
+        "title": "Completa unas preguntas rápidas",
+        "description": "Cuéntanos cómo sientes tu piel, tus preocupaciones y tus objetivos."
+      },
+      {
+        "step": 3,
+        "title": "Recibe tu diagnóstico",
+        "description": "Te mostraremos insights sobre tu piel y posibles necesidades."
+      },
+      {
+        "step": 4,
+        "title": "Descubre tu rutina ideal",
+        "description": "Obtén productos recomendados y elige comprar o hablar con un asesor."
+      }
+    ]
+  },
+  "scanner_section": {
+    "id": "scanner",
+    "title": "Empieza tu análisis facial",
+    "description": "Sube una foto frontal o responde el formulario para generar tu diagnóstico personalizado.",
+    "tabs": [
+      {
+        "label": "Subir foto",
+        "type": "upload"
+      },
+      {
+        "label": "Responder formulario",
+        "type": "form"
+      }
+    ],
+    "upload_module": {
+      "enabled": true,
+      "title": "Sube tu foto",
+      "accepted_formats": [".jpg", ".jpeg", ".png", ".webp"],
+      "max_file_size_mb": 10,
+      "instructions": [
+        "Foto frontal",
+        "Buena iluminación",
+        "Sin gafas si es posible",
+        "Sin filtros"
+      ],
+      "privacy_note": "Tu imagen será usada únicamente para generar tu diagnóstico facial."
+    }
+  },
+  "form": {
+    "id": "skin_form",
+    "title": "Cuéntanos sobre tu piel",
+    "submit_label": "Ver mi diagnóstico",
+    "fields": [
+      {
+        "name": "full_name",
+        "label": "Nombre",
+        "type": "text",
+        "required": true,
+        "placeholder": "Tu nombre"
+      },
+      {
+        "name": "email",
+        "label": "Correo electrónico",
+        "type": "email",
+        "required": true,
+        "placeholder": "tuemail@correo.com"
+      },
+      {
+        "name": "age_range",
+        "label": "Rango de edad",
+        "type": "select",
+        "required": true,
+        "options": ["18-24", "25-34", "35-44", "45-54", "55+"]
+      },
+      {
+        "name": "skin_type_perceived",
+        "label": "¿Cómo percibes tu piel?",
+        "type": "select",
+        "required": true,
+        "options": ["Grasa", "Seca", "Mixta", "Sensible", "No estoy seguro/a"]
+      },
+      {
+        "name": "main_concerns",
+        "label": "¿Cuáles son tus principales preocupaciones?",
+        "type": "multiselect",
+        "required": true,
+        "options": [
+          "Acné",
+          "Manchas",
+          "Poros visibles",
+          "Resequedad",
+          "Brillo excesivo",
+          "Líneas de expresión",
+          "Sensibilidad",
+          "Textura irregular"
+        ]
+      },
+      {
+        "name": "skin_feel",
+        "label": "¿Cómo sientes tu piel al final del día?",
+        "type": "radio",
+        "required": true,
+        "options": [
+          "Muy grasosa",
+          "Normal",
+          "Tirante o reseca",
+          "Mixta según la zona"
+        ]
+      },
+      {
+        "name": "current_routine",
+        "label": "¿Tienes rutina de skincare actualmente?",
+        "type": "radio",
+        "required": true,
+        "options": ["Sí", "No", "A veces"]
+      },
+      {
+        "name": "goal",
+        "label": "¿Qué te gustaría mejorar primero?",
+        "type": "textarea",
+        "required": false,
+        "placeholder": "Ejemplo: controlar grasa, reducir manchas, hidratar mejor"
+      },
+      {
+        "name": "consent",
+        "label": "Acepto el tratamiento de mis datos para recibir mi diagnóstico y recomendaciones",
+        "type": "checkbox",
+        "required": true
+      }
+    ]
+  },
+  "result_logic": {
+    "title": "Lógica del diagnóstico",
+    "possible_outputs": [
+      {
+        "result_id": "oily_skin",
+        "label": "Piel grasa",
+        "conditions": [
+          "skin_type_perceived = Grasa",
+          "skin_feel = Muy grasosa"
+        ],
+        "summary": "Tu piel presenta tendencia a producir más sebo de lo normal.",
+        "recommendations": [
+          "Limpieza suave de control de grasa",
+          "Sérum ligero",
+          "Hidratante oil-free",
+          "Protector solar no comedogénico"
+        ]
+      },
+      {
+        "result_id": "dry_skin",
+        "label": "Piel seca",
+        "conditions": [
+          "skin_type_perceived = Seca",
+          "skin_feel = Tirante o reseca"
+        ],
+        "summary": "Tu piel necesita reforzar hidratación y nutrición.",
+        "recommendations": [
+          "Limpiador hidratante",
+          "Sérum humectante",
+          "Crema nutritiva",
+          "Protector solar hidratante"
+        ]
+      },
+      {
+        "result_id": "combination_skin",
+        "label": "Piel mixta",
+        "conditions": [
+          "skin_type_perceived = Mixta",
+          "skin_feel = Mixta según la zona"
+        ],
+        "summary": "Tu piel combina zonas con grasa y otras con más resequedad.",
+        "recommendations": [
+          "Limpieza equilibrante",
+          "Sérum ligero",
+          "Hidratante balanceada",
+          "Protector solar liviano"
+        ]
+      },
+      {
+        "result_id": "sensitive_skin",
+        "label": "Piel sensible",
+        "conditions": [
+          "skin_type_perceived = Sensible"
+        ],
+        "summary": "Tu piel puede reaccionar fácilmente a activos o factores externos.",
+        "recommendations": [
+          "Productos calmantes",
+          "Fórmulas sin fragancia fuerte",
+          "Rutina simple",
+          "Protector solar para piel sensible"
+        ]
+      }
+    ]
+  },
+  "results_section": {
+    "id": "resultados",
+    "title": "Tu diagnóstico incluirá",
+    "cards": [
+      {
+        "title": "Tipo de piel estimado",
+        "description": "Una lectura inicial de las necesidades principales de tu piel."
+      },
+      {
+        "title": "Principales preocupaciones detectadas",
+        "description": "Identificación de señales como resequedad, brillo, sensibilidad o textura."
+      },
+      {
+        "title": "Rutina sugerida",
+        "description": "Paso a paso recomendado según tu perfil."
+      },
+      {
+        "title": "Productos recomendados",
+        "description": "Selección personalizada según tu diagnóstico."
+      }
+    ]
+  },
+  "recommendation_module": {
+    "title": "Productos recomendados",
+    "display_type": "cards",
+    "max_products": 4,
+    "product_fields": [
+      "name",
+      "image",
+      "short_description",
+      "price",
+      "benefit",
+      "cta_url"
+    ],
+    "fallback_message": "Aún no tenemos una recomendación exacta para tu perfil. Habla con un asesor y te ayudamos."
+  },
+  "advisor_section": {
+    "id": "asesor",
+    "title": "¿Prefieres ayuda personalizada?",
+    "description": "Si quieres una recomendación más guiada, puedes hablar con uno de nuestros asesores.",
+    "buttons": [
+      {
+        "label": "Hablar por WhatsApp",
+        "type": "external_link",
+        "url": "https://wa.me/0000000000"
+      },
+      {
+        "label": "Ver productos recomendados",
+        "type": "anchor",
+        "anchor": "#resultados"
+      }
+    ]
+  },
+  "social_proof": {
+    "title": "Lo que buscan nuestras usuarias",
+    "items": [
+      "Encontrar productos adecuados sin perder tiempo",
+      "Tener más claridad sobre su tipo de piel",
+      "Comprar con más confianza",
+      "Recibir una rutina simple y efectiva"
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿El diagnóstico reemplaza una consulta dermatológica?",
+        "answer": "No. Este análisis es orientativo y está pensado para ayudarte a encontrar productos y rutinas más adecuadas."
+      },
+      {
+        "question": "¿Necesito subir una foto obligatoriamente?",
+        "answer": "No siempre. También puedes completar el formulario para obtener una recomendación inicial."
+      },
+      {
+        "question": "¿Qué tipo de foto debo usar?",
+        "answer": "Una foto frontal, con buena luz, sin filtros y preferiblemente sin maquillaje muy cargado."
+      },
+      {
+        "question": "¿Mis datos están protegidos?",
+        "answer": "Sí. La información se utiliza únicamente para generar tu diagnóstico y mejorar tu experiencia."
+      }
+    ]
+  },
+  "final_cta": {
+    "title": "Empieza hoy tu análisis facial",
+    "description": "Descubre una rutina más adecuada para tu piel y elige tus productos con más seguridad.",
+    "button": {
+      "label": "Quiero mi diagnóstico",
+      "anchor": "#scanner"
+    }
+  },
+  "footer": {
+    "brand": "Malva Beauty Shop",
+    "links": [
+      { "label": "Política de privacidad", "url": "/privacy-policy" },
+      { "label": "Términos y condiciones", "url": "/terms" },
+      { "label": "Contacto", "url": "/contact" }
+    ],
+    "copyright": "© 2026 Malva Beauty Shop"
+  },
+  "integrations": {
+    "form_submission": {
+      "provider": "webhook",
+      "method": "POST",
+      "endpoint": "https://your-webhook-url.com/facial-analysis"
+    },
+    "crm": {
+      "enabled": true,
+      "provider": "hubspot"
+    },
+    "analytics": {
+      "google_analytics": true,
+      "meta_pixel": true,
+      "tiktok_pixel": false
+    },
+    "email_marketing": {
+      "enabled": true,
+      "provider": "klaviyo"
+    }
+  },
+  "states": {
+    "loading": {
+      "title": "Estamos analizando tu perfil...",
+      "description": "Esto solo tomará unos segundos."
+    },
+    "success": {
+      "title": "Tu diagnóstico está listo",
+      "description": "Ya puedes ver tus resultados y recomendaciones."
+    },
+    "error": {
+      "title": "Hubo un problema",
+      "description": "No pudimos procesar tu información. Inténtalo nuevamente."
+    }
+  }
+}
